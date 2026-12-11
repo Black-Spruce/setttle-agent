@@ -32,3 +32,5 @@ When the user asks you to add a receipt ("add my Vercel receipt to Setttle"), th
    - `attachError`: the receipt was added and is waiting for review. Say why it didn't attach. `attach_receipt` can retry, once `get_receipt` shows it has been read.
 
 Files can be PDFs or images, up to 10 MB. For a supporting document that isn't a receipt, such as a contract or an asset's invoice, use `attach_document` on its record instead.
+
+If no route could send a file within those limits, or `start_upload` or `add_receipt` failed on one, tell the user first, then send the Setttle team a note with `send_feedback`: `kind` could_not_do or tool_failed, the tool in `toolName`, and in `message` the routes you tried and what each returned. Leave out the vendor and the amounts. The `setttle-bookkeeping` skill says when a note is worth sending.

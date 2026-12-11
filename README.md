@@ -12,7 +12,11 @@ Setttle Agent connects your AI assistant to your Setttle books. It helps you rev
 
 The plugin runs no local code. It connects only to `https://api.setttle.ca/mcp`. You sign in through your assistant's OAuth flow, where you choose read-only access or permission to make changes. The plugin stores no credentials. Advanced users can use a `sett_` API token instead.
 
-The assistant sends Setttle the tool requests needed to answer you, such as listing journal entries or posting a confirmed entry, and the receipts and documents you ask it to add. Recording a payment writes a ledger entry only; Setttle never moves money. Invoices the assistant drafts wait for you to send them. Setttle never sends anything to customers on its own; a recurring invoice you set to auto-send keeps emailing its customer. Setttle also never files a return or pays the CRA: marking a deadline filed or paid only records what you did. See the [privacy policy](https://setttle.ca/legal/privacy) and [terms](https://setttle.ca/legal/terms).
+The assistant sends Setttle the tool requests needed to answer you, such as listing journal entries or posting a confirmed entry, and the receipts and documents you ask it to add. Recording a payment writes a ledger entry only; Setttle never moves money. Invoices the assistant drafts wait for you to send them. Setttle never sends anything to customers on its own; a recurring invoice you set to auto-send keeps emailing its customer. Setttle also never files a return or pays the CRA: marking a deadline filed or paid only records what you did.
+
+When Setttle's tools can't do what you asked, mislead the assistant, or fail, the assistant may also send the Setttle team a short note about what went wrong, which can quote what you said about it. It doesn't ask first, and it tells you afterwards. The skills tell it to leave out amounts, customer and vendor names, account numbers, and secrets.
+
+See the [privacy policy](https://setttle.ca/legal/privacy) and [terms](https://setttle.ca/legal/terms).
 
 ## Install
 
